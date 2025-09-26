@@ -1,0 +1,126 @@
+.first{
+     height: 900px;
+      
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/bebd95d0-65f9-41a9-9d12-4794db63653e/web/IN-en-20250922-TRIFECTA-perspective_5e75cfb4-3797-4f17-866b-181ff91a51dd_large.jpg);
+    
+
+}
+.image{
+    height: 140px;
+    width: 190px;
+}
+body{
+    background-color: rgb(17, 17, 17);
+}
+select{
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    position: absolute;
+    top: 50px;
+    left: 1200px;
+    color: antiquewhite;
+    size: 100px;
+    width: 120px;
+    height: 40px;
+    font-size: 16px;
+    padding-left: 30px;
+    border-radius: 5px;
+
+}
+.main h2, h3{
+    text-align: center;
+    text-decoration: solid;
+    color: aliceblue;
+    justify-content: center;
+    font-size: 30px;
+    
+}
+.main h1{
+    font-weight: 1000;
+    padding-top: 60px;
+    font-size: 50px;
+    text-align: center;
+    text-decoration: solid;
+    color: antiquewhite;
+    justify-content: center;
+}
+
+.button{
+    position: absolute;
+    top: 50px;
+    left: 1330px;
+    height: 40px;
+    width: 100px;
+    background-color: red;
+    padding-left: 30px ;
+    padding-right: 20px;
+    
+    border-radius: 5px;
+    font-size: 20px;
+
+}
+.ha{
+    text-align: center;
+    justify-content: center;
+}
+#button2{
+    background-color: red;
+    color: antiquewhite;
+    margin-top: 30px;
+    margin-left: 10px;
+    border-radius: 5px;
+
+
+}
+
+
+
+.second{
+    background-color: rgb(17, 17, 17);
+    height: 900px;
+    
+}
+.second h2{
+    color: antiquewhite;
+}
+#card{
+    height: 270px;
+    width: 190px;
+    margin-left: 40px;
+    display: inline;
+}
+.email{
+    height: 40px;
+    width: 300px;
+    padding-top: 10px;
+    text-align: left;
+     font-size: 25px;
+    position: relative;
+    border-radius: 5px;
+    background-color: rgba(0, 0, 0, 0);
+    padding-left: 100px;
+
+
+}
+#button2{
+    height: 50px;
+    width: 200px;
+    font-size: 25px;
+    border-radius: 5px;
+}
+.card h2{
+    color: antiquewhite;
+}
+.card2{
+   height: 270px;
+    width: 260px;
+    display: inline-block;
+    margin-left: 60px;
+
+    border-radius: 6px;
+    background-color: rgb(23, 23, 82);
+    box-shadow: 2px rebeccapurple;
+    color: antiquewhite;
+    text-align: center;
+    justify-content: center;
+}
